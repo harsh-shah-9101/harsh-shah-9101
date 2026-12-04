@@ -46,10 +46,4 @@ Java · C · C++ · Python · R · PHP · HTML · CSS · Redux · Pinia · Radix
 
 </details>
 
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh-shah-9101&bg_color=000000&color=ffffff&line=06C167&point=ffffff&area=true&area_color=06C167&hide_border=true&radius=16" width="100%" alt="Contribution graph">
-</p>
-
 <p align="center"><br><img src="assets/footer.svg" width="420" alt="Thanks for visiting"></p>
