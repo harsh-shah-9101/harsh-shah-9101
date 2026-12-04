@@ -46,4 +46,8 @@ Java · C · C++ · Python · R · PHP · HTML · CSS · Redux · Pinia · Radix
 
 </details>
 
+## Contributions
+
+<img src="assets/contrib.svg" width="100%" alt="GitHub contributions in the last 12 months, drawn as an animated dot matrix">
+
 <p align="center"><br><img src="assets/footer.svg" width="420" alt="Thanks for visiting"></p>
