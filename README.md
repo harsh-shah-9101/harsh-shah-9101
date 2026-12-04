@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="assets/avatar.svg" width="160" alt="HS dot-matrix logo">
-</p>
-
-<p align="center">
   <img src="assets/hero.svg" width="100%" alt="Hi, I'm Harsh Shah. I build apps people actually use.">
 </p>
 
